@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Loop ring with an arrow head, around a play triangle. -->
+    <path
+        android:pathData="M54,32 A22,22 0 1,0 76,54"
+        android:strokeWidth="6"
+        android:strokeColor="#F0F2F0"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#F0F2F0"
+        android:pathData="M53,22 L66,32 L53,42 Z" />
+    <path
+        android:fillColor="#FF7CC5"
+        android:pathData="M49,45 L63,54 L49,63 Z" />
+</vector>

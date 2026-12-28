@@ -1,0 +1,15 @@
+# Signing key and its password: never commit these
+*.jks
+*.keystore
+*.p12
+keystore.properties
+
+# Built apps
+*.apk
+*.aab
+
+# Local settings
+.claude/settings.local.json
+local.properties
+.idea/
+*.iml
