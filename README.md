@@ -8,7 +8,7 @@ The clip is encoded once and cached. The app then writes the long video by copyi
 
 - `VideoLooper`: the Android app (Kotlin, Jetpack Compose, Media3)
 - `PlayStore`: draft store listing and graphics
-- `website`: draft home page, privacy policy and `app-ads.txt`
+- `website`: home page, privacy policy and `app-ads.txt`. The live copy is published from the [mjvapps2026-eng.github.io](https://github.com/mjvapps2026-eng/mjvapps2026-eng.github.io) repository, so change both
 
 ## Build
 

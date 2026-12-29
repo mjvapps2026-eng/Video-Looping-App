@@ -33,7 +33,15 @@ Long videos are large: about 3.8 GB per hour at 1080p. YouTube requires a verifi
 
 This app contains ads. It is not affiliated with or endorsed by YouTube or Google.
 
+**App or game:** App. **Free or paid:** Free
+
 **Category:** Video Players & Editors
+
+**Contact email:** mjvapps2026@gmail.com
+
+**Website:** https://mjvapps2026-eng.github.io (AdMob looks for `app-ads.txt` on this site, so don't leave it out)
+
+**Privacy policy** (entered under App content): https://mjvapps2026-eng.github.io/privacy-policy.html
 
 **Graphics:** `icon-512.png`, `feature-1024x500.png`, `screenshot-1.png` to `screenshot-3.png`
 
@@ -46,6 +54,22 @@ This app contains ads. It is not affiliated with or endorsed by YouTube or Googl
 | Sign-in needed to review the app | No |
 | Target age | 18 and over (keeps the app outside the rules for children's apps) |
 | News, health, finance or government app | No |
+
+## Content rating
+
+Play Console asks for this questionnaire, and Google Play does not allow unrated apps. The wording of the questions can differ from this table.
+
+**Email for the rating certificate:** mjvapps2026@gmail.com
+
+**Category:** the option for apps that are not games, social or communication apps
+
+| Topic | Draft answer |
+|---|---|
+| Violence, sexual content, strong language, drugs, gambling | No |
+| Users can talk to each other or share content inside the app | No. Finished videos are handed to YouTube or another app the user picks |
+| Shares the user's location with other users | No |
+| Digital purchases | No |
+| Contains ads, if asked | Yes |
 
 ## Data safety
 
@@ -77,7 +101,13 @@ Based on Google's published disclosure for the ad library in the app. All of it 
 
 **If the task is interrupted:** The unfinished file cannot be played, so the app deletes it and the user has to start again.
 
-**Video link:** needed. Record the phone's screen while you choose a clip, tap "Create looped video", leave the app and open the progress notification. Upload it to YouTube as unlisted.
+**Video link:** needed. Record the phone's screen and upload it to YouTube as unlisted:
+
+1. Open Video Looper and tap "Choose video". Pick a clip with nothing private in it.
+2. Set the length to 1 hour, so the export runs long enough to see.
+3. Tap "Create looped video". Allow notifications if Android asks.
+4. Go to the home screen while it runs, then pull down the notification shade to show the progress and the Cancel button.
+5. Tap the notification to return to the app, and wait for "Saved to Movies/Video Looper".
 
 ## Release
 
